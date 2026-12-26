@@ -1,3 +1,7 @@
+---
+date: 2026-12-25
+---
+
 # Why 13 Parameters Couldn't Learn XOR Until I added ReLU
 
 Two neural networks with identical architectures, initial parameters and optimisation settings were trained on the same dataset. One achieved 100% classification accuracy while the other converged to 50%. The only architectural diff was the presence of ReLU activation in the hidden layer.
